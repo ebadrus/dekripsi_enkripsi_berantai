@@ -16,3 +16,5 @@ nilai_awal = 10
 # ⚠️ JANGAN DIUBAH
 print("Kunci Enkripsi Akhir (kunci_C):", kunci_C)
 # jika nilai_awal = 10, maka kunci_C harus menghasilkan angka 30
+
+# tambah baris 20
